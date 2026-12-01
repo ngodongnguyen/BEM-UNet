@@ -2,8 +2,6 @@
 
 Code repository for **BEM-UNet**: a boundary-enhanced medical image segmentation architecture built upon efficient state-space modeling.
 
-The BEM-UNet paper is published in *The Visual Computer* (2026): [https://doi.org/10.1007/s00371-026-04849-5](https://doi.org/10.1007/s00371-026-04849-5).
-
 ## Architecture
 
 ![BEM-UNet Architecture](architecturev2.png)
