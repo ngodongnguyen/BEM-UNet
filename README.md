@@ -2,8 +2,7 @@
 
 Code repository for **BEM-UNet**: a boundary-enhanced medical image segmentation architecture built upon efficient state-space modeling.
 
-The BEM-UNet paper has been accepted for publication in *The Visual Computer*.
-
+The BEM-UNet paper is published in *The Visual Computer* (2026): [https://doi.org/10.1007/s00371-026-04849-5](https://doi.org/10.1007/s00371-026-04849-5).
 
 ## Architecture
 
@@ -146,3 +145,23 @@ Then run `python train.py`.
 - [VMamba](https://github.com/MzeroMiko/VMamba) — backbone and pre-trained weights
 - [Swin-UNet](https://github.com/HuCaoFighting/Swin-Unet) — dataset preparation reference
 - [VM-UNet](https://arxiv.org/abs/2402.02491) — foundational SSM-based segmentation baseline
+
+---
+
+## Citation
+
+If you find our work useful in your research or use our code or model, please cite our published paper:
+
+> Ngo, D.-N., Hoang, V. T., & Le, V.-T. (2026). BEM-UNet: a boundary-enhanced state space UNet for medical image segmentation. *The Visual Computer, 42*, Article 635. https://doi.org/10.1007/s00371-026-04849-5
+
+```bibtex
+@article{ngo2026bemunet,
+  title   = {BEM-UNet: a boundary-enhanced state space UNet for medical image segmentation},
+  author  = {Ngo, Dong-Nguyen and Hoang, Vinh Truong and Le, Viet-Tuan},
+  journal = {The Visual Computer},
+  volume  = {42},
+  pages   = {635},
+  year    = {2026},
+  doi     = {10.1007/s00371-026-04849-5}
+}
+```
