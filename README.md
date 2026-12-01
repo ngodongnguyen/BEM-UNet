@@ -150,7 +150,7 @@ Then run `python train.py`.
 
 ## Citation
 
-If you use this code, please cite the published paper:
+If you find our work useful in your research or use our code or model, please cite our published paper:
 
 > Ngo, D.-N., Hoang, V. T., & Le, V.-T. (2026). BEM-UNet: a boundary-enhanced state space UNet for medical image segmentation. *The Visual Computer, 42*, Article 635. https://doi.org/10.1007/s00371-026-04849-5
 
